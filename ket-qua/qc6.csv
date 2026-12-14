@@ -1,4 +1,4 @@
 seq,cam,calib_step_frame,sync_signature,flags_confirmed,flags_false,main_root_cause,verdict,condition
-sequence_04,cam01,,chua_kiem,0,0,chua_kiem,Hold,"Số đo khớp (xe đỗ 2,6 px; xe chạy 2,1 px). Mở lại khi đã xem track 5 frame 5, track 90 frame 9, track 8/10 frame 8 trên cam01 và các xe khác khớp ảnh"
+sequence_04,cam01,,chua_kiem,2,0,LBL,Rework,"Sửa track 5 (box 9,50 m, LiDAR khoảng 4,8 m) và xóa track 90 (frame 4–11, dưới 10 điểm LiDAR), chạy lại bộ kiểm tra không còn 2 cờ này. Calibration/đồng bộ: số đo khớp (xe đỗ 2,6 px; xe chạy 2,1 px), còn cần xác nhận các xe khác khớp ảnh"
 sequence_04,cam03,,chua_kiem,0,0,chua_kiem,Hold,"Số đo khớp (xe đỗ 1,8 px; xe chạy 2,9 px). Mở lại khi đã xem ít nhất 1 ảnh cam03 và thấy xe đỗ, xe chạy đều khớp"
 sequence_04,cam05,,chua_kiem,0,0,chua_kiem,Hold,"Số đo khớp (xe đỗ 3,1 px; xe chạy 2,3 px). Mở lại khi đã xem ít nhất 1 ảnh cam05 và thấy xe đỗ, xe chạy đều khớp"
