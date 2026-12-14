@@ -12,3 +12,8 @@ sequence_02,10,9,cam05,P2,"xác nhận seq02 sạch (0 cờ, kiểm tra hình ch
 sequence_01,7,4,cam03,P1,"đối chứng trước cờ calib_step (cam03 f7, trước mốc nhảy f8)","hộp không ôm khít hoàn toàn, lệch rất nhẹ (~1,2 px)"
 sequence_01,11,4,cam03,P1,"xác nhận cờ calib_step cam03 f8-19 (xe đỗ track 4)","cờ đúng (SNS): hộp lệch rõ theo hướng ngược lại (~20,6 px; toàn đoạn f8-19 xe đỗ med 18,8 px, xe chạy med 20,4 px)"
 sequence_01,12,3,cam01,P1,"xác nhận cờ size_drift track 3 (f10-19, +25%)","cờ đúng (LBL): hộp dài hơn thân xe và đám điểm LiDAR (l=5,44 m so với 4,35 m ở f0)"
+sequence_05,11,4,cam01,P5,"đối chứng trước cờ calib_step cam01 f12-19 (xe đỗ track 4, trước mốc f12)","hộp khớp thân xe đỗ; cam01 f0-11 xe đỗ med 2,3 px, xe chạy med 2,1 px"
+sequence_05,13,4,cam01,P5,"xác nhận cờ calib_step cam01 f12-19 (0.75 deg), xe đỗ track 4","cờ đúng (SNS): hộp xe đỗ dời rõ khỏi thân xe so với f11; cam01 f12-19 xe đỗ med 13,4 px (≈0,75°), cam03/cam05 cùng đoạn vẫn ~2 px"
+sequence_05,13,9,cam01,P5,"tách calibration hay đồng bộ: xe chạy track 9 cùng frame với lượt xe đỗ","xe chạy lệch cùng hướng, cùng cỡ với xe đỗ (f12-19 xe chạy med 12,4 px vs xe đỗ 13,4 px) → không phụ thuộc vận tốc ⇒ calibration (SNS), không phải đồng bộ"
+sequence_05,14,3,cam01,P5,"xác nhận cờ implied_speed track 3 (f14-15, 95 m/s) - mốc trước nhảy","mốc f14: track 3 nằm trên xe đỗ (x≈18,9 m, y≈-6,1 m), track 8 nằm trên xe chạy (x≈14,3 m, y≈1,8 m)"
+sequence_05,15,8,cam01,P5,"xác nhận cờ implied_speed track 8 (f14-15, 91 m/s) - mốc sau nhảy","cờ đúng (LBL): tại f15 track 3 và 8 hoán đổi ID (3 sang xe chạy x≈13,6 m; 8 sang xe đỗ x≈18,9 m), xác nhận ID swap từ frame 15"
