@@ -25,7 +25,7 @@ Phân máy CVAT: P1 → seq01, P2 → seq02, P3 → seq03, P4 → seq04, P5 → 
 
 - Xe đỗ track: 4 (speed 0,36 m/s, lệch 2,4 px)
 - Xe chạy track: 10 (speed 13,36 m/s, lệch 3,6 px)
-- Nhân chứng đang bất đồng (nếu có): ...
+- Nhân chứng đang bất đồng (nếu có): không
 
 ## Cá nhân
 
