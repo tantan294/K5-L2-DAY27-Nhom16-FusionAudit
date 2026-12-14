@@ -11,6 +11,6 @@ sequence_03,cam05,,co,1,0,SNS,Rework,"Đồng bộ lại thời gian cam05 cho c
 sequence_04,cam01,,chua_kiem,2,0,LBL,Rework,"Sửa track 5 (box 9,50 m, LiDAR khoảng 4,8 m) và xóa track 90 (frame 4–11, dưới 10 điểm LiDAR), chạy lại bộ kiểm tra không còn 2 cờ này. Calibration/đồng bộ: số đo khớp (xe đỗ 2,6 px; xe chạy 2,1 px), còn cần xác nhận các xe khác khớp ảnh"
 sequence_04,cam03,,chua_kiem,0,0,chua_kiem,Hold,"Số đo khớp (xe đỗ 1,8 px; xe chạy 2,9 px). Mở lại khi đã xem ít nhất 1 ảnh cam03 và thấy xe đỗ, xe chạy đều khớp"
 sequence_04,cam05,,chua_kiem,0,0,chua_kiem,Hold,"Số đo khớp (xe đỗ 3,1 px; xe chạy 2,3 px). Mở lại khi đã xem ít nhất 1 ảnh cam05 và thấy xe đỗ, xe chạy đều khớp"
-sequence_05,cam01,12,chua_kiem,0,0,chua_kiem,Hold,"Cờ calib_step 0,75 độ > 0,5 độ ở frame 12–19, chưa xem ảnh. Mở lại khi đã xem 1 ảnh cam01 trước và 1 ảnh từ frame 12, so xe đỗ với xe chạy; đồng thời xác nhận 2 cờ implied_speed của track 3 và 8 (frame 14–15)"
+sequence_05,cam01,12,khong,3,0,SNS,Rework,"Calibration lại cam01 từ frame 12 (hiện 0,75 độ; xe đỗ 13,4 px, xe chạy 12,4 px ở frame 12–19), đo lại không quá 0,5 độ ở mọi frame. Đổi lại ID track 3 và 8 từ frame 15 (lỗi LBL), chạy lại không còn cờ implied_speed"
 sequence_05,cam03,,chua_kiem,0,0,chua_kiem,Hold,"Không có cờ calib_step hay moving_only, chưa xem ảnh. Mở lại khi đã xem ít nhất 1 ảnh cam03 và thấy xe đỗ, xe chạy đều khớp"
 sequence_05,cam05,,chua_kiem,0,0,chua_kiem,Hold,"Không có cờ calib_step hay moving_only, chưa xem ảnh. Mở lại khi đã xem ít nhất 1 ảnh cam05 và thấy xe đỗ, xe chạy đều khớp"
