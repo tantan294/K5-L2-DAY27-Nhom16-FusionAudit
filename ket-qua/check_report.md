@@ -13,7 +13,7 @@
 
 **Sequence sạch (`sequence_02`, 0 cờ) và đánh giá ngưỡng:**
 - `sequence_02` không phát sinh cờ nào ở bộ ngưỡng đã chốt trong `ket-qua/thresholds.yaml`. Độ lệch hình chiếu trung vị trên cả 3 camera chỉ `1,6–2,1 px` (xe đỗ) và `2,3–3,1 px` (xe chạy), chênh lệch lớn nhất `1,5 px` (`cam03`, thấp hơn nhiều so với `moving_px = 6.0` và `calib_deg = 0.5° ≈ 9 px`).
-- P2 đã xác nhận bằng 3 lượt mở ảnh tại `frame 10` (`cam01`, `cam03`, `cam05`): hình chiếu khớp thân xe cả xe đỗ lẫn xe chạy → bộ ngưỡng **không bị quá lỏng** và cũng **không báo cờ giả** trên sequence sạch (không cần chỉnh lại ngưỡng). Ghi chú: trong 3D có hiện tượng chồng hộp giữa `track 7` và `track 9` (6 luật hiện tại không bắt).
+- P2 đã xác nhận bằng 3 lượt mở ảnh tại `frame 10` (`cam01`, `cam03`, `cam05`): xe đỗ cùng `T9`, `T10` khớp hộp trên cả 3 camera → bộ ngưỡng **không bị quá lỏng** và cũng **không báo cờ giả** trên sequence sạch (không cần chỉnh lại ngưỡng). Ghi chú: `T7` bị `T9` che trên ảnh; hộp 7 và 9 chồng `~1,3 m` trong 3D, điểm LiDAR trải ra ngoài hộp `0,46–0,48 m` ở chỗ chồng (6 luật hiện tại không bắt).
 
 **Phân biệt đồng bộ và calibration:**
 - **Calibration (`sequence_01`, `cam03`, frame 8–19):** trước mốc nhảy (`f7`, xe đỗ `track 4`) chỉ lệch rất nhẹ (`~1,2 px`); từ `f8–19`, **cả xe đỗ** (trung vị **`18,8 px`**, `17,0–19,5 px`; riêng `track 4` ở `f11` lệch `20,6 px`) **và xe chạy** (trung vị **`20,4 px`**, `18,3–22,2 px`) đều lệch cùng một bậc thang `~1,10°` (> `0,5°`) không phụ thuộc vận tốc ⇒ **calibration (`SNS`)**.
