@@ -1,6 +1,6 @@
 seq,cam,calib_step_frame,sync_signature,flags_confirmed,flags_false,main_root_cause,verdict,condition
-sequence_01,cam01,,chua_kiem,0,0,chua_kiem,Hold,"Số đo khớp (xe đỗ 2,4 px; xe chạy 2,0 px), chưa xem ảnh. Mở lại khi đã xem ít nhất 1 ảnh cam01 và thấy xe đỗ, xe chạy đều khớp; xác nhận cờ size_drift của track 3 (frame 10–19)"
-sequence_01,cam03,8,chua_kiem,0,0,chua_kiem,Hold,"Từ frame 8 lệch cả xe đỗ (18,7 px) và xe chạy (20,5 px), 1,10 độ > 0,5 độ; chưa xem ảnh. Mở lại khi đã xem 1 ảnh cam03 trước và 1 ảnh từ frame 8. Nếu xác nhận: Rework, mã SNS, calibration lại cam03 từ frame 8"
+sequence_01,cam01,,chua_kiem,1,0,LBL,Rework,"Trả chiều dài box track 3 về 4,35 m ở frame 10–19 (hiện 5,44 m), chạy lại không còn cờ size_drift. Calibration/đồng bộ: số đo khớp (xe đỗ 2,4 px; xe chạy 2,0 px), còn cần xác nhận các xe khác khớp ảnh cam01"
+sequence_01,cam03,8,khong,1,0,SNS,Rework,"Calibration lại cam03 từ frame 8 (hiện 1,10 độ; xe đỗ 18,8 px, xe chạy 20,4 px ở frame 8–19), đo lại không quá 0,5 độ ở mọi frame"
 sequence_01,cam05,,chua_kiem,0,0,chua_kiem,Hold,"Số đo khớp (xe đỗ 2,4 px; xe chạy 2,2 px), chưa xem ảnh. Mở lại khi đã xem ít nhất 1 ảnh cam05 và thấy xe đỗ, xe chạy đều khớp"
 sequence_02,cam01,,khong,0,0,,Release,
 sequence_02,cam03,,khong,0,0,,Release,

@@ -2,8 +2,8 @@
 
 | Sequence | Đơn vị (camera/track/đoạn) | Quyết định | Con số làm bằng chứng | Điều kiện |
 | --- | --- | --- | --- | --- |
-| 01 | cam03, từ frame 8 | Hold | Frame 0–7: xe đỗ 1,4 px, xe chạy 2,9 px. Frame 8–19: xe đỗ 18,7 px, xe chạy 20,5 px (1,10° > 0,5°). Nhật ký calibration cũng đổi góc 0,9° đúng ở frame 8 | Xem 1 ảnh cam03 trước frame 8 và 1 ảnh từ frame 8. Nếu xe đỗ và xe chạy cùng lệch: Rework cam03 từ frame 8, mã `SNS`, calibration lại |
-| 01 | Track 3, frame 10–19 | Hold | Box dài 4,35 m nhảy lên 5,44 m (tăng 25%) ở frame 10, trong khi LiDAR vẫn trải 4,35 m ở frame 12, 18, 19 | Xem 1 ảnh từ frame 10. Nếu hộp dài hơn xe: Rework track 3 frame 10–19, mã `LBL`, trả chiều dài về 4,35 m |
+| 01 | cam03, từ frame 8 | Rework (`SNS`) | Frame 0–7: xe đỗ 1,4 px, xe chạy 2,9 px. Frame 8–19: xe đỗ 18,8 px, xe chạy 20,4 px (1,10° > 0,5°), cả hai nhóm cùng lệch nên là calibration. Đã xem ảnh cam03: xe đỗ track 4 lệch khoảng 1,2 px ở frame 7 và 20,6 px ở frame 11 | Calibration lại cam03 từ frame 8, đo lại không quá 0,5° ở mọi frame |
+| 01 | Track 3, frame 10–19 | Rework (`LBL`) | Box dài 4,35 m nhảy lên 5,44 m (tăng 25%) ở frame 10, trong khi LiDAR vẫn trải 4,35 m ở frame 12, 18, 19. Đã xem frame 12 cam01: hộp dài hơn thân xe | Trả chiều dài box về 4,35 m ở frame 10–19; chạy lại không còn cờ `size_drift` |
 | 01 | cam01, cam05 (calibration và đồng bộ) | Hold | Trung vị xe đỗ / xe chạy: cam01 2,4 / 2,0 px; cam05 2,4 / 2,2 px; không có cờ | Xem ít nhất một ảnh mỗi camera. Nếu khớp: Release |
 | 02 | cam01, cam03, cam05 (cả sequence) | Release | 0 cờ từ 6 luật. Trung vị xe đỗ / xe chạy: cam01 1,7 / 2,3 px; cam03 1,6 / 3,1 px; cam05 2,1 / 2,5 px. Đã xem 3 ảnh ở frame 10 (mỗi camera một ảnh): xe đỗ và xe chạy đều khớp | Không có. Ghi chú: track 7 và 9 có hộp chồng nhau trong 3D ở frame 10, 6 luật không bắt; hỏi coach cùng với track 8 và 10 ở sequence 04 |
 | 03 | cam05, cả sequence (cờ ở frame 0–9) | Rework (`SNS`) | Frame 0–9: xe đỗ 1,9 px, xe chạy 12,5 px. Frame 10–19: xe đỗ 2,1 px, xe chạy 5,0 px. Cùng xe chạy đó trên cam01 và cam03 chỉ lệch khoảng 2 px | Đồng bộ lại thời gian cam05, đo lại chênh xe chạy và xe đỗ không quá 6 px ở mọi frame |
